@@ -1,0 +1,47 @@
+{
+    "memberships": [
+        {
+            "name": "NP Membership",
+            "level": "np",
+            "cost": "Free for registered nonprofits",
+            "benefits": [
+                "Listing on the membership directory",
+                "Invitations to networking events",
+                "Monthly chamber newsletter"
+            ]
+        },
+        {
+            "name": "Bronze Membership",
+            "level": "bronze",
+            "cost": "GHC 500 per year",
+            "benefits": [
+                "Everything in NP Membership",
+                "Discounted rates for chamber events",
+                "One training workshop per year"
+            ]
+        },
+        {
+            "name": "Silver Membership",
+            "level": "silver",
+            "cost": "GHC 1,000 per year",
+            "benefits": [
+                "Everything in Bronze Membership",
+                "Chance to appear in the homepage spotlight",
+                "Social media features",
+                "Three training workshops per year"
+            ]
+        },
+        {
+            "name": "Gold Membership",
+            "level": "gold",
+            "cost": "GHC 2,000 per year",
+            "benefits": [
+                "Everything in Silver Membership",
+                "Top spotlight position on the homepage",
+                "Free advertisement in the monthly newsletter",
+                "Free entry to all chamber events",
+                "Event sponsorship opportunities"
+            ]
+        }
+    ]
+}

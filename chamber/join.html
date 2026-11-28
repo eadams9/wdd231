@@ -27,8 +27,7 @@
     <link rel="stylesheet" href="styles/larger.css">
 
     <script src="scripts/site.js" defer></script>
-    <script src="scripts/weather.js" defer></script>
-    <script src="scripts/spotlights.js" defer></script>
+    <script src="scripts/join.js" defer></script>
 </head>
 
 <body>
@@ -116,6 +115,42 @@
                     <button type="submit">Submit Application</button>
                 </form>
             </section>
+            <section class="levels">
+                <h2 id="levels-title">Membership Levels</h2>
+
+                <article class="level-card np">
+                    <h3>NP Membership</h3>
+                    <p>For non-profit organizations. No fee.</p>
+                    <button type="button" class="details-button" data-level="np">View benefits</button>
+                </article>
+
+                <article class="level-card bronze">
+                    <h3>Bronze Membership</h3>
+                    <p>A starting level for growing businesses.</p>
+                    <button type="button" class="details-button" data-level="bronze">View benefits</button>
+                </article>
+
+                <article class="level-card silver">
+                    <h3>Silver Membership</h3>
+                    <p>More visibility and training.</p>
+                    <button type="button" class="details-button" data-level="silver">View benefits</button>
+                </article>
+
+                <article class="level-card gold">
+                    <h3>Gold Membership</h3>
+                    <p>Our top level, with the most exposure.</p>
+                    <button type="button" class="details-button" data-level="gold">View benefits</button>
+                </article>
+            </section>
+        </div>
+
+        <dialog id="membership-details">
+            <button id="close-dialog" aria-label="Close details dialog">&times;</button>
+            <h2 id="membership-title"></h2>
+            <h3>Benefits include:</h3>
+            <ul id="membership-benefits"></ul>
+            <p id="cost"></p>
+        </dialog>
     </main>
 
     <footer>

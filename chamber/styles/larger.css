@@ -97,6 +97,11 @@
   .spotlight-grid {
     grid-template-columns: repeat(3, 1fr)
   }
+
+  .join-layout {
+    grid-template-columns: 3fr 2fr;
+    gap: 2rem
+  }
 }
 
 @media only screen and (min-width: 64rem) {
